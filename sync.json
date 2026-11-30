@@ -2,7 +2,7 @@
   "upstream": {
     "repo": "END5876/Mousebot",
     "path": "../Mousebot",
-    "ref": "e60a065f40294e560a75f95d428d5098fea3e18f"
+    "ref": "fd77e6bb3648cb079c9524239fc28c93df51643c"
   },
   "roots": [
     "admin/",
