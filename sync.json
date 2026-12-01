@@ -2,7 +2,7 @@
   "upstream": {
     "repo": "END5876/Mousebot",
     "path": "../Mousebot",
-    "ref": "fd77e6bb3648cb079c9524239fc28c93df51643c"
+    "ref": "9965183ce25c4d1d6f248e8c1eb0501c293d8835"
   },
   "roots": [
     "admin/",
@@ -161,6 +161,7 @@
     "test/results/**",
     "test/splitbill.test.js",
     "test/ttsTextSplitter.test.js",
+    "test/voiceRecorder.test.js",
     "utils/heartbeat.js"
   ],
   "liteOwned": [
