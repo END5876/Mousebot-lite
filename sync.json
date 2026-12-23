@@ -2,7 +2,7 @@
   "upstream": {
     "repo": "END5876/Mousebot",
     "path": "../Mousebot",
-    "ref": "49cbbb57f0ea12a659628eafbaa3e6366c680048"
+    "ref": "63f7ba208ad0f31acb93af3aaba777164284f07e"
   },
   "roots": [
     "admin/",
@@ -150,6 +150,7 @@
     "handlers/splitbill/**",
     "handlers/voice/**",
     "handlers/voiceHandler.js",
+    "handlers/xLinkFixerHandler.js",
     "test/aiDefaultMode.test.js",
     "test/aiTTS.test.js",
     "test/aiTools.test.js",
